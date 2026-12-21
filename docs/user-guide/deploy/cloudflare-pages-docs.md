@@ -64,6 +64,7 @@ Cloudflare → **我的个人资料** → **API 令牌** → **创建令牌** �
 
 - `push` 到 `main` 且变更 `docs/**`、`.vitepress/**` 等 → 自动 `yarn docs:site:build` 并部署  
 - 也可在 GitHub **Actions** 页手动 **Run workflow**
+- 若未配置 `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID`（个人 fork 常见），workflow 会跳过部署并以成功结束，不会报错
 
 首次 push 含该 workflow 的文件后，到 **Actions** 查看 **Deploy docs site (VitePress)** 是否成功。
 
